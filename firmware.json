@@ -1,0 +1,24 @@
+{
+  "updated": "2026-11-10",
+  "source": "https://support.apple.com/en-us/106340",
+  "models": [
+    {"id": "pro2", "name": "AirPods Pro 2", "latest": "9B47", "hasANC": true, "hasHeadTracking": true},
+    {"id": "pro3", "name": "AirPods Pro 3", "latest": "9B47", "hasANC": true, "hasHeadTracking": true},
+    {"id": "pro1", "name": "AirPods Pro (1st gen)", "latest": "6F21", "hasANC": true, "hasHeadTracking": true},
+    {"id": "ap4anc", "name": "AirPods 4 (ANC)", "latest": "9B47", "hasANC": true, "hasHeadTracking": true},
+    {"id": "ap4", "name": "AirPods 4", "latest": "9B47", "hasANC": false, "hasHeadTracking": true},
+    {"id": "ap5", "name": "AirPods 5", "latest": "9B47", "hasANC": false, "hasHeadTracking": true},
+    {"id": "ap3", "name": "AirPods 3", "latest": "6F21", "hasANC": false, "hasHeadTracking": true},
+    {"id": "ap2", "name": "AirPods 2", "latest": "6F21", "hasANC": false, "hasHeadTracking": false},
+    {"id": "max2", "name": "AirPods Max 2", "latest": "9B47", "hasANC": true, "hasHeadTracking": true},
+    {"id": "max1c", "name": "AirPods Max (USB-C)", "latest": "7E108", "hasANC": true, "hasHeadTracking": true},
+    {"id": "max1l", "name": "AirPods Max (Lightning)", "latest": "6F25", "hasANC": true, "hasHeadTracking": true}
+  ],
+  "known": [
+    "9B47", "9A350", "9A348", "8B41", "8E258", "8B40", "8E251", "8B39", "8B34", "8B30", "8B28",
+    "8B25", "8B21", "8A358", "8A357", "8A356", "7E108", "7E101", "7E93", "6F25", "7B21", "7B20",
+    "7B19", "6F21", "7A304", "7A302", "7A294", "6F8", "6A326", "6F7", "6A325", "6A324", "6A321",
+    "6A317", "6B34", "6B32", "6A305", "6A303", "6A300", "6A301", "5E135", "5E133", "5B59", "5B58",
+    "5A377", "5A374", "4E71", "6.8.8"
+  ]
+}
